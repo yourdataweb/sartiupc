@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Il·lustració d'una aula amb pissarra, taules i llibres">
+  <title>Il·lustració d'una aula amb pissarra, taules i llibres</title>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfbfd"/>
+      <stop offset="1" stop-color="#f9f9fc"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aeb4cb"/>
+      <stop offset="1" stop-color="#898ea0"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e7f0"/>
+      <stop offset="1" stop-color="#cbd0e2"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a58520"/>
+      <stop offset="1" stop-color="#715b16"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+
+  <!-- floor -->
+  <rect y="452" width="800" height="148" fill="url(#floor)"/>
+  <path d="M0 452h800" stroke="#33374b" stroke-width="2"/>
+
+  <!-- window with daylight -->
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#9096a8" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#9096a8" stroke-width="7"/>
+  <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
+
+  <!-- picture on the wall -->
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#eaeaed" stroke="#9096a8" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#e5d297"/>
+  <circle cx="676" cy="132" r="10" fill="#c9a227"/>
+
+  <!-- board -->
+  <rect x="376" y="140" width="300" height="176" rx="8" fill="#252a3f" stroke="#9096a8" stroke-width="7"/>
+  <g stroke="#fafafd" stroke-width="4" stroke-linecap="round" opacity=".8" fill="none">
+    <path d="M404 180h120M404 206h180M404 232h96M404 258h150"/>
+  </g>
+  <path d="M436 292c22-34 44-34 66 0" stroke="#c9a227" stroke-width="4" fill="none"/>
+  <!-- desks -->
+  <g>
+    <rect x="366" y="356" width="168" height="14" rx="4" fill="#a58520"/>
+    <path d="M380 370v84M518 370v84" stroke="#33374b" stroke-width="7"/>
+    <rect x="392" y="322" width="30" height="34" rx="3" fill="#f9f9fc" stroke="#33374b" stroke-width="2.5"/>
+    <rect x="436" y="330" width="46" height="26" rx="3" fill="#e5d297" stroke="#33374b" stroke-width="2.5"/>
+  </g>
+  <g>
+    <rect x="566" y="356" width="168" height="14" rx="4" fill="#a58520"/>
+    <path d="M580 370v84M718 370v84" stroke="#33374b" stroke-width="7"/>
+    <rect x="590" y="322" width="30" height="34" rx="3" fill="#f9f9fc" stroke="#33374b" stroke-width="2.5"/>
+  </g>
+  <!-- books -->
+  <g>
+    <rect x="668" y="446" width="86" height="12" rx="3" fill="#232a4a"/>
+    <rect x="676" y="432" width="70" height="12" rx="3" fill="#c9a227"/>
+    <rect x="684" y="418" width="54" height="12" rx="3" fill="#e5d297"/>
+  </g>
+</svg>
