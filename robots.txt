@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sartiupc.vilanovailageltru.info/sitemap.xml
+Sitemap: https://sarti-upc.vilanovailageltru.info/sitemap.xml
